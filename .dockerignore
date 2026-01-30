@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log
+.env
+.git
+.server.log
+server/data/*.json
+server/data/*.log
+

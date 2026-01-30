@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html class="light" lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta name="theme-color" content="#2bee79"/>
+    <link rel="manifest" href="/manifest.webmanifest"/>
+    <link rel="icon" href="/assets/placeholder.svg" type="image/svg+xml"/>
+    <title>勋章墙 - 窝了么</title>
+    <script src="/assets/tailwindcss.js"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#f472b6',
+              'background-light': '#fdfaf9',
+              'background-dark': '#221510',
+            },
+            fontFamily: {
+              display: ['Plus Jakarta Sans', 'Noto Sans SC', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display text-[#181311] dark:text-white flex justify-center">
+    <div class="relative w-full max-w-[430px] min-h-screen shadow-2xl overflow-hidden border-x border-zinc-100 dark:border-zinc-800 pb-28">
+      <header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 flex items-center justify-between">
+        <button class="w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-zinc-900 shadow-sm border border-zinc-100 dark:border-zinc-800 active:scale-95 transition-transform">
+          <span class="material-symbols-outlined">arrow_back_ios_new</span>
+        </button>
+        <h1 class="text-xl font-bold tracking-tight">勋章墙</h1>
+        <div class="w-10"></div>
+      </header>
+
+      <main class="px-4 pt-4">
+        <div class="bg-white dark:bg-zinc-900 rounded-2xl p-6 shadow-sm border border-zinc-100 dark:border-zinc-800">
+          <div class="text-sm font-bold mb-2">进行中</div>
+          <div class="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
+            勋章详情页已打通跳转入口（从「我的」->「查看全部」）。下一步可接入真实解锁规则与进度展示。
+          </div>
+        </div>
+      </main>
+
+      <nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-full max-w-[430px] px-4 z-50">
+        <div class="bg-white/95 dark:bg-zinc-900/95 backdrop-blur-lg rounded-full shadow-[0_12px_40px_rgba(0,0,0,0.1)] border border-zinc-100/50 dark:border-zinc-800/50 px-4 py-2 flex justify-around items-center">
+          <div class="flex flex-col items-center gap-0.5 text-zinc-400 dark:text-zinc-500 cursor-pointer py-1 w-1/4">
+            <span class="material-symbols-outlined text-[24px]">home</span>
+            <span class="text-[10px] font-bold">首页</span>
+          </div>
+          <div class="flex flex-col items-center gap-0.5 text-zinc-400 dark:text-zinc-500 cursor-pointer py-1 w-1/4">
+            <span class="material-symbols-outlined text-[24px]">show_chart</span>
+            <span class="text-[10px] font-bold">趋势</span>
+          </div>
+          <div class="flex flex-col items-center gap-0.5 text-zinc-400 dark:text-zinc-500 cursor-pointer py-1 w-1/4">
+            <span class="material-symbols-outlined text-[24px]">history</span>
+            <span class="text-[10px] font-bold">历史</span>
+          </div>
+          <div class="flex flex-col items-center gap-0.5 text-zinc-400 dark:text-zinc-500 cursor-pointer py-1 w-1/4">
+            <span class="material-symbols-outlined text-[24px]">person</span>
+            <span class="text-[10px] font-bold">我的</span>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <script src="/assets/config.js" defer></script>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

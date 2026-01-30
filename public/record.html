@@ -1,0 +1,272 @@
+﻿<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="theme-color" content="#2bee79"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<link rel="icon" href="/assets/placeholder.svg" type="image/svg+xml"/>
+  <title>便便记录 - 窝了么</title>
+<script src="/assets/tailwindcss.js"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4d125",
+                        "background-light": "#FFFDF0",
+                        "background-dark": "#221f10",
+                        "pastel-green": "#d1f425",
+                        "soft-gray": "#8a8360",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "system-ui", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    keyframes: {
+                        bounceSoft: {
+                            '0%, 100%': { transform: 'translateY(0) scale(1.05)' },
+                            '50%': { transform: 'translateY(-8px) scale(1.08)' },
+                        }
+                    },
+                    animation: {
+                        'bounce-soft': 'bounceSoft 2s ease-in-out infinite',
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hand-drawn-border {
+            border: 2px solid #e6e4db;
+            border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        #smoothness-slider {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 20px;
+            background: linear-gradient(to right, #ffb3ba, #ffdfba, #ffffba, #baffc9, #bae1ff);
+            border-radius: 12px;
+            outline: none;
+            border: 3px solid white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        #smoothness-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 32px;
+            height: 32px;
+            background: #f4d125;
+            border: 3px solid white;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(244, 209, 37, 0.4);
+        }
+        .selected-glow {
+            box-shadow: 0 0 20px rgba(244, 209, 37, 0.4);
+        }
+        .motion-line {
+            position: absolute;
+            background: #f4d125;
+            border-radius: 2px;
+            opacity: 0.6;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181711] dark:text-white min-h-screen pb-32 flex justify-center">
+<div class="relative w-full max-w-[430px] min-h-screen shadow-2xl overflow-hidden border-x border-black/5 dark:border-white/10">
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 flex items-center justify-between">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-neutral-800 shadow-sm text-[#181711] dark:text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h2 class="text-xl font-bold tracking-tight">记录详情</h2>
+<div class="w-10"></div>
+</div>
+<main class="px-4 space-y-6">
+<div class="flex gap-3 pt-2">
+<div class="flex-1 bg-white dark:bg-neutral-800 p-3 rounded-full flex items-center justify-center gap-2 shadow-sm border border-primary/20">
+<span class="material-symbols-outlined text-primary text-xl">calendar_today</span>
+<span class="text-sm font-semibold">今天</span>
+</div>
+<div class="flex-1 bg-white dark:bg-neutral-800 p-3 rounded-full flex items-center justify-center gap-2 shadow-sm border border-primary/20">
+<span class="material-symbols-outlined text-primary text-xl">schedule</span>
+<span class="text-sm font-semibold">09:30</span>
+</div>
+</div>
+<section>
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold flex items-center gap-2">
+<span class="w-2 h-6 bg-primary rounded-full"></span>
+                    便便形状
+                </h3>
+<span class="text-xs text-soft-gray bg-white dark:bg-neutral-800 px-3 py-1 rounded-full shadow-sm">布里斯托分类</span>
+</div>
+<div class="overflow-x-auto hide-scrollbar -mx-4">
+<div class="flex items-stretch px-4 gap-4 py-4">
+<div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-white dark:bg-neutral-800 shadow-sm border-2 border-transparent hover:border-primary/30 transition-all min-w-[140px] opacity-80">
+<div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center overflow-hidden">
+<div class="w-16 h-16 bg-cover bg-center" style="background-image: url('/assets/placeholder.svg');"></div>
+</div>
+<div class="text-center">
+<p class="text-sm font-bold">1型：硬球状</p>
+<p class="text-[10px] text-soft-gray">极难排出</p>
+</div>
+</div>
+<div class="relative flex flex-col items-center gap-3 p-4 rounded-xl bg-primary/10 dark:bg-primary/20 shadow-xl border-2 border-primary transition-all min-w-[140px] animate-bounce-soft selected-glow">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm animate-pulse">
+                            选中
+                        </div>
+<div class="w-20 h-20 bg-primary/30 rounded-full flex items-center justify-center overflow-hidden relative">
+<div class="w-16 h-16 bg-cover bg-center drop-shadow-[0_8px_10px_rgba(0,0,0,0.1)]" style="background-image: url('/assets/placeholder.svg');"></div>
+</div>
+<div class="text-center">
+<p class="text-sm font-bold text-black">3型：有裂缝</p>
+<p class="text-[10px] text-black/60">正常状态</p>
+</div>
+<div class="absolute -bottom-2 w-2/3 h-1 bg-black/5 blur-sm rounded-full"></div>
+</div>
+<div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-white dark:bg-neutral-800 shadow-sm border-2 border-transparent hover:border-primary/30 transition-all min-w-[140px] opacity-80">
+<div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center overflow-hidden">
+<div class="w-16 h-16 bg-cover bg-center" style="background-image: url('/assets/placeholder.svg');"></div>
+</div>
+<div class="text-center">
+<p class="text-sm font-bold">4型：光滑状</p>
+<p class="text-[10px] text-soft-gray">非常理想</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-white dark:bg-neutral-800 shadow-sm border-2 border-transparent hover:border-primary/30 transition-all min-w-[140px] opacity-80">
+<div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center overflow-hidden">
+<div class="w-16 h-16 bg-cover bg-center" style="background-image: url('/assets/placeholder.svg');"></div>
+</div>
+<div class="text-center">
+<p class="text-sm font-bold">6型：糊状</p>
+<p class="text-[10px] text-soft-gray">轻微腹泻</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h3 class="text-lg font-bold flex items-center gap-2 mb-4">
+<span class="w-2 h-6 bg-primary rounded-full"></span>
+                颜色
+            </h3>
+<div class="bg-white dark:bg-neutral-800 p-6 rounded-2xl shadow-sm border border-primary/10 flex justify-between">
+<label class="size-10 rounded-full border-4 border-white shadow-sm ring-1 ring-black/5 cursor-pointer flex-shrink-0 transition-transform active:scale-125" style="background-color: rgb(232, 227, 210);">
+<input class="hidden" name="color-picker" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-4 border-white shadow-sm ring-1 ring-black/5 cursor-pointer flex-shrink-0 transition-transform active:scale-125" style="background-color: rgb(244, 209, 37);">
+<input class="hidden" name="color-picker" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-4 border-primary shadow-md ring-2 ring-primary/20 cursor-pointer flex-shrink-0 relative transition-transform scale-110" style="background-color: rgb(139, 69, 19);">
+<input checked="" class="hidden" name="color-picker" type="radio"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-sm">check</span>
+</div>
+<div class="absolute -top-1 -right-1 w-3 h-3 bg-primary border-2 border-white rounded-full"></div>
+</label>
+<label class="size-10 rounded-full border-4 border-white shadow-sm ring-1 ring-black/5 cursor-pointer flex-shrink-0 transition-transform active:scale-125" style="background-color: rgb(79, 121, 66);">
+<input class="hidden" name="color-picker" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-4 border-white shadow-sm ring-1 ring-black/5 cursor-pointer flex-shrink-0 transition-transform active:scale-125" style="background-color: rgb(47, 79, 79);">
+<input class="hidden" name="color-picker" type="radio"/>
+</label>
+<label class="size-10 rounded-full border-4 border-white shadow-sm ring-1 ring-black/5 cursor-pointer flex-shrink-0 transition-transform active:scale-125" style="background-color: rgb(44, 44, 44);">
+<input class="hidden" name="color-picker" type="radio"/>
+</label>
+</div>
+</section>
+<section>
+<h3 class="text-lg font-bold flex items-center gap-2 mb-4">
+<span class="w-2 h-6 bg-primary rounded-full"></span>
+                是否顺畅
+            </h3>
+<div class="bg-white dark:bg-neutral-800 p-6 rounded-2xl shadow-sm border border-primary/10">
+<div class="relative pt-8 pb-4">
+<div class="absolute -top-2 left-0 right-0 flex justify-between px-1 pointer-events-none">
+<div class="flex flex-col items-center gap-1">
+<span class="text-2xl opacity-60">😫</span>
+<span class="text-[10px] font-bold text-soft-gray">费劲</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-2xl opacity-60">😟</span>
+</div>
+<div class="relative flex flex-col items-center gap-1 -translate-y-2 scale-125">
+<span class="text-2xl">😐</span>
+<div class="motion-line h-1 w-3 -left-3 top-2 rotate-12 animate-pulse"></div>
+<div class="motion-line h-1 w-3 -right-3 top-2 -rotate-12 animate-pulse"></div>
+<div class="absolute -bottom-8 bg-primary/20 px-2 py-0.5 rounded-full text-[8px] font-bold whitespace-nowrap">正在调节</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-2xl opacity-60">😊</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-2xl opacity-60">✨</span>
+<span class="text-[10px] font-bold text-soft-gray">极顺畅</span>
+</div>
+</div>
+<input class="cursor-pointer" id="smoothness-slider" max="100" min="0" step="1" type="range" value="50"/>
+</div>
+</div>
+</section>
+<section>
+<h3 class="text-lg font-bold flex items-center gap-2 mb-4">
+<span class="w-2 h-6 bg-primary rounded-full"></span>
+                备注
+            </h3>
+<div class="hand-drawn-border bg-white/50 dark:bg-neutral-800/50 p-4 transition-all focus-within:bg-white focus-within:shadow-inner">
+<textarea class="w-full bg-transparent border-none focus:ring-0 text-sm italic placeholder:text-soft-gray/60" placeholder="记录一下今天的小发现吧... 例如：吃了很多青菜，或者有点肚子痛。" rows="3"></textarea>
+</div>
+</section>
+<div class="pt-4 pb-12">
+<button class="w-full bg-primary hover:bg-primary/90 text-[#181711] font-bold py-4 rounded-full shadow-lg shadow-primary/20 active:scale-95 transition-all flex items-center justify-center gap-2 group">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform">check_circle</span>
+                完成记录
+            </button>
+</div>
+</main>
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-full max-w-[430px] px-6 z-50">
+<nav class="bg-white/95 dark:bg-neutral-900/95 backdrop-blur-xl border border-white/20 shadow-2xl rounded-full px-4 py-2 flex justify-between items-center max-w-sm mx-auto">
+<button class="flex flex-col items-center gap-1 w-16 py-1 text-soft-gray hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] font-bold">首页</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 py-1 text-soft-gray hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">insights</span>
+<span class="text-[10px] font-bold">趋势</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 py-1 text-soft-gray hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">history</span>
+<span class="text-[10px] font-bold">历史</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 py-1 text-soft-gray hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] font-bold">我的</span>
+</button>
+</nav>
+</div>
+
+</div>
+  <script src="/assets/config.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</body></html>

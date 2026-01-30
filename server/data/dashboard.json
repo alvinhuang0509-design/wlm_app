@@ -1,0 +1,21 @@
+﻿{
+    "greeting":  "早上好",
+    "user":  {
+                 "name":  "Alex"
+             },
+    "lastRecord":  {
+                       "hours":  24,
+                       "status":  "肠道活跃中",
+                       "minutes":  15
+                   },
+    "tips":  [
+                 {
+                     "content":  "在早餐酸奶中加入奇亚籽或亚麻籽。这能帮助排便顺畅，改善肠道健康哦！",
+                     "title":  "多吃高纤维食物"
+                 }
+             ],
+    "water":  {
+                  "target":  7,
+                  "current":  4
+              }
+}

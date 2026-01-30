@@ -1,0 +1,71 @@
+﻿{
+    "monthSummary":  {
+                         "count":  28,
+                         "adherence":  85
+                     },
+    "groups":  [
+                   {
+                       "label":  "今天",
+                       "isToday":  true,
+                       "records":  [
+                                       {
+                                           "colorClass":  "bg-yellow-600",
+                                           "summary":  "类型 4 · 香蕉状 · 顺利 😊",
+                                           "id":  "rec_001",
+                                           "shape":  4,
+                                           "smoothness":  75,
+                                           "colorIndex":  1,
+                                           "time":  "09:30",
+                                           "emoji":  "🍌",
+                                           "note":  "早餐后状态不错"
+                                       },
+                                       {
+                                           "colorClass":  "bg-amber-800",
+                                           "summary":  "类型 3 · 块状 · 费力 😫",
+                                           "id":  "rec_002",
+                                           "shape":  3,
+                                           "smoothness":  20,
+                                           "colorIndex":  2,
+                                           "time":  "14:20",
+                                           "muted":  true,
+                                           "emoji":  "🪨",
+                                           "note":  ""
+                                       }
+                                   ]
+                   },
+                   {
+                       "label":  "10月24日",
+                       "isToday":  false,
+                       "records":  [
+                                       {
+                                           "colorClass":  "bg-yellow-500",
+                                           "summary":  "类型 5 · 软块 · 一般 😐",
+                                           "id":  "rec_003",
+                                           "shape":  5,
+                                           "smoothness":  55,
+                                           "colorIndex":  1,
+                                           "time":  "08:15",
+                                           "emoji":  "🍩",
+                                           "note":  "早起有点疲惫"
+                                       }
+                                   ]
+                   },
+                   {
+                       "label":  "10月23日",
+                       "isToday":  false,
+                       "records":  [
+                                       {
+                                           "colorClass":  "bg-amber-700",
+                                           "summary":  "类型 4 · 顺滑 · 非常顺利 😎",
+                                           "id":  "rec_004",
+                                           "shape":  4,
+                                           "smoothness":  85,
+                                           "colorIndex":  1,
+                                           "time":  "07:45",
+                                           "emoji":  "🧴",
+                                           "note":  ""
+                                       }
+                                   ]
+                   }
+               ]
+}

@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="theme-color" content="#2bee79"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<link rel="icon" href="/assets/placeholder.svg" type="image/svg+xml"/>
+  <title>智能提醒设置 - 窝了么</title>
+<script src="/assets/tailwindcss.js"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#FFFDF5",
+                        "background-dark": "#102216",
+                        "accent-pastel": "#e8f5e9",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ios-shadow {
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+        }
+        .nav-pill-shadow {
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+            min-height: 100dvh;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111813] transition-colors duration-300 flex justify-center">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[430px] border-x border-gray-100 dark:border-gray-800 shadow-2xl">
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 pb-2 justify-between">
+<div class="text-[#111813] dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</div>
+<h1 class="text-[#111813] dark:text-white text-xl font-bold leading-tight tracking-tight flex-1 text-center pr-12">智能提醒设置</h1>
+</header>
+<main class="flex-1 overflow-y-auto px-4 pb-48">
+<div class="mt-4 mb-6 p-6 bg-accent-pastel dark:bg-primary/10 rounded-xl relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-[#111813] dark:text-white text-lg font-bold">健康小助手</h3>
+<p class="text-[#61896f] dark:text-primary/70 text-sm mt-1">设置合理的提醒，让生活更有序~</p>
+</div>
+<div class="absolute -right-4 -bottom-4 size-24 bg-primary/20 rounded-full blur-2xl"></div>
+<div class="absolute right-4 top-1/2 -translate-y-1/2">
+<span class="material-symbols-outlined text-5xl text-primary/40">notifications_active</span>
+</div>
+</div>
+<section class="space-y-4">
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900 p-4 rounded-xl ios-shadow justify-between border border-gray-50 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<p class="text-[#111813] dark:text-white text-base font-bold leading-normal">规律提醒</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all">
+<div class="h-full w-[27px] rounded-full bg-white shadow-sm"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900 rounded-xl ios-shadow border border-gray-50 dark:border-gray-800 overflow-hidden">
+<div class="flex items-center gap-4 px-4 min-h-[72px] py-2 justify-between hover:bg-gray-50 dark:hover:bg-gray-800/50 cursor-pointer">
+<div class="flex flex-col justify-center">
+<p class="text-[#111813] dark:text-white text-base font-medium leading-normal">提醒时间点</p>
+<p class="text-[#61896f] dark:text-primary/70 text-sm font-normal leading-normal">08:00, 12:00, 18:00, 21:30</p>
+</div>
+<div class="shrink-0 text-[#111813] dark:text-white">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<div class="h-px bg-gray-100 dark:bg-gray-800 mx-4"></div>
+<div class="flex flex-col gap-2 p-4">
+<label class="flex flex-col w-full">
+<p class="text-[#111813] dark:text-white text-sm font-bold leading-normal pb-2">重复周期</p>
+<div class="relative">
+<select class="appearance-none flex w-full rounded-lg text-[#111813] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dbe6df] dark:border-gray-700 bg-white dark:bg-gray-800 h-12 px-4 text-base font-normal leading-normal">
+<option value="daily">每天</option>
+<option value="weekdays">工作日</option>
+<option value="weekends">周末</option>
+<option value="custom">自定义</option>
+</select>
+<div class="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-[#61896f]">
+<span class="material-symbols-outlined">unfold_more</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+</section>
+<div class="h-8"></div> 
+<section class="space-y-4">
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900 p-4 rounded-xl ios-shadow justify-between border border-gray-50 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-blue-100 dark:bg-blue-900/30 rounded-lg flex items-center justify-center text-blue-500">
+<span class="material-symbols-outlined">hourglass_empty</span>
+</div>
+<p class="text-[#111813] dark:text-white text-base font-bold leading-normal">间隔提醒</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all">
+<div class="h-full w-[27px] rounded-full bg-white shadow-sm"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900 p-4 rounded-xl ios-shadow border border-gray-50 dark:border-gray-800 space-y-4 opacity-50">
+<div class="flex flex-col gap-2">
+<p class="text-[#111813] dark:text-white text-sm font-bold">间隔时长</p>
+<div class="flex gap-2">
+<input class="w-24 rounded-lg border border-[#dbe6df] dark:border-gray-700 bg-white dark:bg-gray-800 h-12 px-4 focus:ring-primary focus:border-primary" placeholder="60" type="number"/>
+<span class="flex items-center text-[#61896f] text-sm">分钟提醒一次</span>
+</div>
+</div>
+<div class="p-3 bg-gray-50 dark:bg-gray-800 rounded-lg">
+<p class="text-xs text-[#61896f]">开启后，每隔固定时长我们会提醒您关注健康状况，适合久坐提醒。</p>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-20 pointer-events-none">
+<div class="p-4 pointer-events-auto">
+<button class="w-full bg-primary hover:bg-primary/90 text-[#111813] font-bold py-4 rounded-2xl shadow-lg shadow-primary/20 transition-transform active:scale-95 mb-6">
+                保存设置
+            </button>
+<nav class="bg-white dark:bg-gray-900 rounded-full nav-pill-shadow h-16 flex items-center justify-around px-6 mb-4 border border-white/50 dark:border-gray-800/50 backdrop-blur-md">
+<div class="flex flex-col items-center gap-0.5 cursor-pointer group">
+<span class="material-symbols-outlined text-[#61896f] group-hover:text-[#111813] transition-colors">home</span>
+<span class="text-[10px] text-[#61896f] group-hover:text-[#111813]">首页</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 cursor-pointer group">
+<span class="material-symbols-outlined text-[#61896f] group-hover:text-[#111813] transition-colors">monitoring</span>
+<span class="text-[10px] text-[#61896f] group-hover:text-[#111813]">趋势</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 cursor-pointer group">
+<span class="material-symbols-outlined text-[#61896f] group-hover:text-[#111813] transition-colors">history</span>
+<span class="text-[10px] text-[#61896f] group-hover:text-[#111813]">历史</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 cursor-pointer">
+<span class="material-symbols-outlined text-primary filled-icon">person</span>
+<span class="text-[10px] text-primary font-bold">我的</span>
+</div>
+</nav>
+</div>
+<div class="h-4 bg-transparent"></div>
+</div>
+</div>
+
+  <script src="/assets/config.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</body></html>

@@ -1,0 +1,12 @@
+﻿{
+    "regularEnabled":  true,
+    "times":  [
+                  "08:00",
+                  "12:00",
+                  "18:00",
+                  "21:30"
+              ],
+    "repeat":  "daily",
+    "intervalEnabled":  false,
+    "intervalMinutes":  60
+}

@@ -1,0 +1,207 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="theme-color" content="#2bee79"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<link rel="icon" href="/assets/placeholder.svg" type="image/svg+xml"/>
+  <title>窝了么</title>
+<script src="/assets/tailwindcss.js"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "pastel-green": "#A8D5BA",
+                        "vibrant-green": "#4ADE80",
+                        "soft-green": "#D4EDDA",
+                        "deep-green": "#4A7058",
+                        "cream": "#FEF9E7",
+                        "warm-white": "#FFFEFA",
+                        "cloud-blue": "#E3F2FD",
+                        "water-blue": "#90CAF9",
+                        "trend-purple": "#A78BFA",
+                        "history-orange": "#FB923C",
+                        "profile-pink": "#F472B6",
+                    },
+                    fontFamily: {
+                        "sans": ["Noto Sans SC", "Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "bubble": "2rem",
+                        "card": "1.5rem",
+                    },
+                    boxShadow: {
+                        "soft": "0 8px 30px rgba(168, 213, 186, 0.2)",
+                        "cartoon": "0 6px 0 rgba(0, 0, 0, 0.05)",
+                        "nav": "0 -4px 20px rgba(0, 0, 0, 0.04)",
+                    },
+                    keyframes: {
+                        'elastic-bounce': {
+                            '0%, 100%': { transform: 'scale(1, 1) translateY(0)' },
+                            '30%': { transform: 'scale(1.25, 0.75) translateY(0)' },
+                            '40%': { transform: 'scale(0.75, 1.25) translateY(-4px)' },
+                            '50%': { transform: 'scale(1.15, 0.85) translateY(0)' },
+                            '65%': { transform: 'scale(0.95, 1.05) translateY(-1px)' },
+                            '75%': { transform: 'scale(1.05, 0.95) translateY(0)' },
+                        },
+                        'fade-slide-up': {
+                            '0%': { opacity: '0', transform: 'translateY(4px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    },
+                    animation: {
+                        'elastic-bounce': 'elastic-bounce 0.6s cubic-bezier(0.4, 0, 0.2, 1)',
+                        'fade-slide-up': 'fade-slide-up 0.4s ease-out forwards',
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-cream text-deep-green overflow-x-hidden;
+                -webkit-tap-highlight-color: transparent;
+            }
+        }
+        .progress-circle {
+            transform: rotate(-90deg);
+        }.nav-active .material-symbols-outlined {
+            @apply animate-elastic-bounce fill-[1];
+        }
+        .nav-active span:last-child {
+            @apply animate-fade-slide-up;
+        }.nav-home-active { @apply text-vibrant-green nav-active; }
+        .nav-trends-active { @apply text-trend-purple nav-active; }
+        .nav-history-active { @apply text-history-orange nav-active; }
+        .nav-profile-active { @apply text-profile-pink nav-active; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex justify-center">
+<div class="relative w-full max-w-[430px] min-h-screen flex flex-col bg-cream shadow-2xl overflow-hidden border-x border-pastel-green/20">
+<div class="absolute top-10 -left-10 opacity-20 pointer-events-none">
+<span class="material-symbols-outlined text-[100px]">cloud</span>
+</div>
+<div class="absolute top-40 -right-8 opacity-20 pointer-events-none">
+<span class="material-symbols-outlined text-[80px]">cloud</span>
+</div>
+<div class="flex items-center px-8 pt-10 pb-6 justify-between relative z-10">
+<div class="flex flex-col">
+<p class="text-sm font-medium opacity-70">欢迎回来,</p>
+<h2 class="text-2xl font-black tracking-tight">早上好，Alex! 👋</h2>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded-2xl w-12 h-12 bg-white/80 shadow-soft border border-pastel-green/30 text-pastel-green active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[26px]">notifications</span>
+</button>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto px-6 pb-32 relative z-10">
+<div class="flex flex-col items-center justify-center py-6 relative">
+<div class="relative w-72 h-72 flex items-center justify-center">
+<div class="absolute inset-4 rounded-full bg-white/60 shadow-inner"></div>
+<svg class="absolute inset-0 w-full h-full progress-circle" viewBox="0 0 100 100">
+<circle class="text-soft-green/30" cx="50" cy="50" fill="transparent" r="42" stroke="currentColor" stroke-linecap="round" stroke-width="8"></circle>
+<circle class="text-pastel-green" cx="50" cy="50" fill="transparent" r="42" stroke="currentColor" stroke-dasharray="264" stroke-dashoffset="66" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="flex flex-col items-center text-center">
+<p class="text-xs font-bold text-deep-green/60 mb-1">距离上次已过去</p>
+<div class="flex items-baseline justify-center">
+<span class="text-6xl font-black text-deep-green">24</span>
+<span class="text-xl font-bold text-pastel-green mx-1">时</span>
+<span class="text-6xl font-black text-deep-green">15</span>
+<span class="text-xl font-bold text-pastel-green ml-1">分</span>
+</div>
+<div class="mt-4 px-4 py-1.5 bg-pastel-green/20 rounded-full flex items-center gap-2">
+<span class="w-2 h-2 bg-pastel-green rounded-full animate-pulse"></span>
+<span class="text-[11px] font-bold text-deep-green tracking-wide">肠道活跃中</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-8 px-2">
+<button class="group w-full bg-pastel-green hover:bg-opacity-90 active:translate-y-1 transition-all py-5 rounded-bubble flex items-center justify-center gap-3 shadow-cartoon border-b-4 border-deep-green/10">
+<span class="material-symbols-outlined text-white text-3xl font-bold">add_circle</span>
+<span class="text-white text-xl font-black tracking-wider">快速记录</span>
+</button>
+</div>
+<div class="space-y-5 px-2">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-black flex items-center gap-2">
+                    今日小贴士 
+                    <span class="material-symbols-outlined text-pastel-green">stars</span>
+</h3>
+</div>
+<div class="bg-white p-6 rounded-card border-2 border-soft-green shadow-soft relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 opacity-10 group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-[80px]">eco</span>
+</div>
+<div class="flex items-start gap-4 relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-soft-green flex items-center justify-center shrink-0 border-b-4 border-deep-green/5">
+<span class="material-symbols-outlined text-deep-green text-3xl">restaurant</span>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-lg font-bold text-deep-green">多吃高纤维食物</p>
+<p class="text-sm text-deep-green/70 leading-relaxed font-medium">在早餐酸奶中加入奇亚籽或亚麻籽。这能帮助排便顺畅，改善肠道健康哦！</p>
+</div>
+</div>
+</div>
+<div class="bg-cloud-blue/40 p-6 rounded-card border-2 border-water-blue/20 shadow-soft relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 opacity-10 group-hover:-translate-y-2 transition-transform">
+<span class="material-symbols-outlined text-[80px]">water_drop</span>
+</div>
+<div class="flex items-start gap-4 relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-water-blue/30 flex items-center justify-center shrink-0 border-b-4 border-water-blue/20">
+<span class="material-symbols-outlined text-water-blue text-3xl">water_drop</span>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-lg font-bold text-blue-600/80">水分摄入状态</p>
+<p class="text-sm text-blue-600/60 leading-relaxed font-medium">今天已喝 4 杯水。再喝 3 杯就能达到每日目标，让消化更轻松！</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-28 left-0 right-0 px-10 text-center pointer-events-none opacity-40">
+<p class="text-[10px] font-bold uppercase tracking-widest text-deep-green/40">切换页签时查看图标弹性缩放与文字淡入动效</p>
+</div>
+<div class="absolute bottom-6 left-6 right-6 z-50">
+<nav class="bg-white/95 backdrop-blur-md rounded-[2.5rem] px-4 py-3 flex justify-between items-center shadow-lg border border-white">
+<button class="flex flex-col items-center justify-center flex-1 py-1 nav-home-active">
+<div class="relative">
+<span class="material-symbols-outlined text-[28px]">home</span>
+</div>
+<span class="text-[10px] font-black mt-0.5">首页</span>
+</button>
+<button class="flex flex-col items-center justify-center flex-1 py-1 text-deep-green/30 hover:text-trend-purple transition-colors">
+<div class="relative">
+<span class="material-symbols-outlined text-[28px]">monitoring</span>
+</div>
+<span class="text-[10px] font-bold mt-0.5">趋势</span>
+</button>
+<button class="flex flex-col items-center justify-center flex-1 py-1 text-deep-green/30 hover:text-history-orange transition-colors">
+<div class="relative">
+<span class="material-symbols-outlined text-[28px]">calendar_today</span>
+</div>
+<span class="text-[10px] font-bold mt-0.5">历史</span>
+</button>
+<button class="flex flex-col items-center justify-center flex-1 py-1 text-deep-green/30 hover:text-profile-pink transition-colors">
+<div class="relative">
+<span class="material-symbols-outlined text-[28px]">person</span>
+</div>
+<span class="text-[10px] font-bold mt-0.5">我的</span>
+</button>
+</nav>
+</div>
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-deep-green/10 rounded-full z-[60]"></div>
+</div>
+
+  <script src="/assets/config.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</body></html>

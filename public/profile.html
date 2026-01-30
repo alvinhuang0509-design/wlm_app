@@ -1,0 +1,217 @@
+﻿<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="theme-color" content="#2bee79"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<link rel="icon" href="/assets/placeholder.svg" type="image/svg+xml"/>
+  <title>个人中心 - 窝了么</title>
+<script src="/assets/tailwindcss.js"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee5b2b",
+                        "background-light": "#fdfaf9",
+                        "background-dark": "#221510",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-tab .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181311] dark:text-white transition-colors duration-300 flex justify-center">
+<div class="relative flex h-auto min-h-screen w-full flex-col max-w-[430px] overflow-x-hidden pb-32 shadow-2xl border-x border-zinc-100 dark:border-zinc-800">
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-50">
+<div class="text-[#181311] dark:text-white flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined cursor-pointer">settings</span>
+</div>
+<h2 class="text-[#181311] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">个人中心</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-xl h-12 bg-transparent text-[#181311] dark:text-white">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<div class="flex p-4 mt-2">
+<div class="flex w-full flex-col gap-4 items-center bg-white dark:bg-zinc-900 rounded-xl p-6 shadow-sm">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-28 w-28 border-4 border-primary/10" style='background-image: url("/assets/placeholder.svg");'>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-[#181311] dark:text-white text-2xl font-bold leading-tight tracking-tight text-center">小乐同学</p>
+<p class="text-[#896b61] dark:text-zinc-400 text-sm mt-1 font-medium leading-normal text-center italic">“自律给我自由，健康由我做主”</p>
+<div class="mt-3 px-4 py-1 bg-primary/10 rounded-full">
+<p class="text-primary text-sm font-bold leading-normal text-center">健康积分: 1250</p>
+</div>
+</div>
+</div>
+<div class="flex w-full border-t border-zinc-100 dark:border-zinc-800 pt-4 mt-2 justify-around">
+<div class="text-center">
+<p class="text-lg font-bold text-[#181311] dark:text-white">12</p>
+<p class="text-xs text-[#896b61] dark:text-zinc-400">关注</p>
+</div>
+<div class="text-center">
+<p class="text-lg font-bold text-[#181311] dark:text-white">458</p>
+<p class="text-xs text-[#896b61] dark:text-zinc-400">粉丝</p>
+</div>
+<div class="text-center">
+<p class="text-lg font-bold text-[#181311] dark:text-white">32</p>
+<p class="text-xs text-[#896b61] dark:text-zinc-400">动态</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between px-4 pb-2 pt-4">
+<h3 class="text-[#181311] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">勋章墙</h3>
+<span class="text-primary text-sm font-medium">查看全部</span>
+</div>
+<div class="flex overflow-x-auto no-scrollbar">
+<div class="flex items-stretch px-4 gap-4 pb-4">
+<div class="flex flex-col gap-3 text-center bg-white dark:bg-zinc-900 p-4 rounded-xl min-w-[120px] shadow-sm border border-orange-50 dark:border-zinc-800">
+<div class="bg-primary/5 rounded-full p-2 aspect-square flex items-center justify-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-16" style='background-image: url("/assets/placeholder.svg");'></div>
+</div>
+<div>
+<p class="text-[#181311] dark:text-white text-sm font-bold">打卡达人</p>
+<p class="text-primary text-[10px] font-bold mt-1 uppercase tracking-wider">已解锁</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 text-center bg-white dark:bg-zinc-900 p-4 rounded-xl min-w-[120px] shadow-sm border border-orange-50 dark:border-zinc-800">
+<div class="bg-primary/5 rounded-full p-2 aspect-square flex items-center justify-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-16" style='background-image: url("/assets/placeholder.svg");'></div>
+</div>
+<div>
+<p class="text-[#181311] dark:text-white text-sm font-bold">早起冠军</p>
+<p class="text-primary text-[10px] font-bold mt-1 uppercase tracking-wider">已解锁</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 text-center bg-white dark:bg-zinc-900 p-4 rounded-xl min-w-[120px] shadow-sm border border-zinc-50 dark:border-zinc-800 opacity-60">
+<div class="bg-zinc-100 dark:bg-zinc-800 rounded-full p-2 aspect-square flex items-center justify-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-16 grayscale" style='background-image: url("/assets/placeholder.svg");'></div>
+</div>
+<div>
+<p class="text-[#181311] dark:text-white text-sm font-bold">饮水先锋</p>
+<p class="text-[#896b61] dark:text-zinc-500 text-[10px] font-bold mt-1 uppercase tracking-wider">未解锁</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 text-center bg-white dark:bg-zinc-900 p-4 rounded-xl min-w-[120px] shadow-sm border border-orange-50 dark:border-zinc-800">
+<div class="bg-primary/5 rounded-full p-2 aspect-square flex items-center justify-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-16" style='background-image: url("/assets/placeholder.svg");'></div>
+</div>
+<div>
+<p class="text-[#181311] dark:text-white text-sm font-bold">运动健将</p>
+<p class="text-primary text-[10px] font-bold mt-1 uppercase tracking-wider">已解锁</p>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4 mt-4 space-y-3">
+<div class="flex items-center gap-4 bg-white dark:bg-zinc-900 p-4 rounded-xl justify-between shadow-sm cursor-pointer hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">alarm</span>
+</div>
+<p class="text-[#181311] dark:text-white text-base font-medium leading-normal flex-1 truncate">智能提醒设置</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-zinc-400">chevron_right</span>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-zinc-900 p-4 rounded-xl justify-between shadow-sm cursor-pointer hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<p class="text-[#181311] dark:text-white text-base font-medium leading-normal flex-1 truncate">隐私锁定</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-zinc-400">chevron_right</span>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-zinc-900 p-4 rounded-xl justify-between shadow-sm cursor-pointer hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">cloud_sync</span>
+</div>
+<p class="text-[#181311] dark:text-white text-base font-medium leading-normal flex-1 truncate">数据云同步</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-zinc-400">chevron_right</span>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-zinc-900 p-4 rounded-xl justify-between shadow-sm cursor-pointer hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">download</span>
+</div>
+<p class="text-[#181311] dark:text-white text-base font-medium leading-normal flex-1 truncate">导出数据</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-zinc-400">chevron_right</span>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-zinc-900 p-4 rounded-xl justify-between shadow-sm cursor-pointer hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">info</span>
+</div>
+<p class="text-[#181311] dark:text-white text-base font-medium leading-normal flex-1 truncate">关于我们</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-zinc-400">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-white dark:bg-zinc-900 rounded-full shadow-[0_12px_40px_rgba(0,0,0,0.1)] border border-zinc-100/50 dark:border-zinc-800/50 px-4 py-2 flex justify-around items-center z-[100]">
+<div class="flex flex-col items-center gap-0.5 text-zinc-400 dark:text-zinc-500 cursor-pointer py-1 w-1/4">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="text-[10px] font-bold">首页</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 text-zinc-400 dark:text-zinc-500 cursor-pointer py-1 w-1/4">
+<span class="material-symbols-outlined text-[24px]">show_chart</span>
+<span class="text-[10px] font-bold">趋势</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 text-zinc-400 dark:text-zinc-500 cursor-pointer py-1 w-1/4">
+<span class="material-symbols-outlined text-[24px]">history</span>
+<span class="text-[10px] font-bold">历史</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 text-primary active-tab cursor-pointer py-1 w-1/4">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-[10px] font-bold">我的</span>
+</div>
+</div>
+</div>
+
+  <script src="/assets/config.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</body></html>
